@@ -10,8 +10,7 @@
     "dev:api": "npm run dev:backend",
     "build": "tsc -p frontend/tsconfig.json && vite build --config frontend/vite.config.ts --configLoader runner",
     "preview": "vite preview --config frontend/vite.config.ts --host 0.0.0.0",
-    "test": "node --experimental-strip-types --test frontend/tests/*.test.ts backend/tests/*.test.mjs shared/tests/*.test.mjs",
-    "start:local": "node serve.mjs"
+    "test": "node --experimental-strip-types --test frontend/tests/*.test.ts backend/tests/*.test.mjs shared/tests/*.test.mjs"
   },
   "dependencies": {
     "react": "^19.2.0",

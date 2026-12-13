@@ -32,11 +32,9 @@ shared/
   scene-import.d.mts    TypeScript contract
   tests/                Parser and validation tests
 api/import-scenes.mjs   Thin Vercel function entry point
-docs/                   Implementation notes
-screenshots/            Existing screenshot gallery
 ```
 
-One root package manifest and lockfile keep installation simple. The root Vite config forwards to the frontend config for compatibility with an existing dev process.
+One root package manifest and lockfile keep installation simple.
 
 ## Local development
 
@@ -108,11 +106,7 @@ Real AI extraction was verified through the frontend-to-backend proxy: 8 AM beca
 
 Deploy the repository root to Vercel using `vercel.json`. Build: `npm run build`; output: `frontend/dist`. Set `GROQ_API_KEY` and optionally `GROQ_MODEL=openai/gpt-oss-20b` in Vercel's server environment. The root `api/` adapter imports backend logic; it is not browser code. Static hosting alone supports the editor, local parser and snapshot links, but needs a separate API for Groq.
 
-Repository: [SHXZ7/first.call](https://github.com/SHXZ7/first.call). A live deployment URL will be added after publishing. Existing screenshot captures in `screenshots/redesign-gallery.html` predate the scene helper and mobile updates; refresh them for submission.
-
-## Compatibility preview
-
-`node serve.mjs` or `start-preview.cmd` serves `frontend/preview.html` on port 5174. This older, self-contained Preact compatibility preview is retained for reference. Use the React source on port 5173 for current development.
+Repository: [SHXZ7/first.call](https://github.com/SHXZ7/first.call).
 
 ## AI disclosure
 
