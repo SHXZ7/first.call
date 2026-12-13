@@ -1,0 +1,28 @@
+{
+  "name": "calltime",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config frontend/vite.config.ts --host 0.0.0.0",
+    "dev:frontend": "npm run dev",
+    "dev:backend": "node --watch backend/src/server.mjs",
+    "dev:api": "npm run dev:backend",
+    "build": "tsc -p frontend/tsconfig.json && vite build --config frontend/vite.config.ts --configLoader runner",
+    "preview": "vite preview --config frontend/vite.config.ts --host 0.0.0.0",
+    "test": "node --experimental-strip-types --test frontend/tests/*.test.ts backend/tests/*.test.mjs shared/tests/*.test.mjs",
+    "start:local": "node serve.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "lucide-react": "^0.468.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.2.2",
+    "@vitejs/plugin-react": "^5.1.0"
+  }
+}
